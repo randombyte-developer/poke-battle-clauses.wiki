@@ -13,6 +13,8 @@ You can activate the `debug` option in the config to get helpful output in the c
 {Clause 'an_example' debug Bulbasaur} Item 'NoItem' allowed: true
 {Clause 'an_example' debug Bulbasaur} --> Items check passed: true
 {Clause 'an_example' debug Bulbasaur} ==> This pokemon is allowed: false
+
+
 {Clause 'an_example' debug Pikachu} Type 'Electric' allowed: true
 {Clause 'an_example' debug Pikachu} --> Type check passed: true
 {Clause 'an_example' debug Pikachu} Move 'Tail Whip' allowed: true
