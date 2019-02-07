@@ -9,6 +9,8 @@ You can black and whitelist:
 - Pokemon moves
 - Pokemon types
 
+After creating a custom clause in the [config](), you can select it in the trainer editor GUI.
 
+__Due to a Pixelmon bug, after editing a clause in the config, you have to restart the server or do this:__
 
 ### ===> [Get quick help on my Discord server](https://discord.gg/ZHZ9Z8T) <===
