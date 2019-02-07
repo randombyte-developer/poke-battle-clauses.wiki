@@ -4,10 +4,10 @@ _This plugin allows you to add finer control to your battle rules for Pixelmon._
 
 You can black and whitelist:
 
-- Pokemon ability
-- Held item
+- Pokemon abilities
+- Held items
 - Pokemon moves
-- Pokemon type
+- Pokemon types
 
 
 
