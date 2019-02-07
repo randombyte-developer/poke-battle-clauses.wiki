@@ -9,7 +9,7 @@ You can black and whitelist:
 - Pokemon moves
 - Pokemon types
 
-After creating a custom clause in the [config](https://github.com/randombyte-developer/poke-battle-clauses/wiki/Clauses-Config), you can select it in the trainer editor GUI.
+After creating a custom clause in the [clauses config](https://github.com/randombyte-developer/poke-battle-clauses/wiki/Clauses-Config), you can select it in the trainer editor GUI.
 
 __Due to a Pixelmon bug, after editing a clause in the config, you have to restart the server or do this:__
 
