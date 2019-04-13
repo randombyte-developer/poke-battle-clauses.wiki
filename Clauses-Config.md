@@ -44,6 +44,6 @@ clauses {
 }
 ```
 
-You can either have a white or black list for the four categories.
+You can either have a white or black list for the categories.
 
 __Note: You probably don't want to have an empty whitelist anywhere. This would mean no ability/item/move/type is allowed. The clause will most likely block every Pokemon!__
