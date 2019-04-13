@@ -18,6 +18,15 @@ clauses {
             ]
             list-type=BLACK
         }
+        legendary=false
+        levels {
+            list=[
+                "1-20",
+                "44",
+                "60-63"
+            ]
+            list-type=WHITE
+        }
         moves {
             list=[
                 Tackle
