@@ -8,6 +8,8 @@ You can black and whitelist:
 - Held items
 - Pokemon moves
 - Pokemon types
+- Legendary Pokemons
+- Pokemon level
 
 After creating a custom clause in the [clauses config](https://github.com/randombyte-developer/poke-battle-clauses/wiki/Clauses-Config), you can select it in the trainer editor GUI.
 
